@@ -6,26 +6,25 @@
 🚀 Currently working at ISRO (URSC)  
 ☁️ Building projects with React, Spring Boot, AWS & MySQL  
 📍 Bengaluru, India  
-🎯 Interested in Backend / Full Stack / Cloud Roles
-
+🎯 Interested in Backend / Full Stack / Software Developer/AI/ML
 ---
 
 ## 🚀 Tech Stack
 
 ### Languages
-Java | JavaScript | Python | SQL | C++
+Java | JavaScript | Python | SQL | C
 
 ### Frontend
 React.js | HTML | CSS | Tailwind | Bootstrap
 
 ### Backend
-Spring Boot | Servlets | JSP | REST APIs | Node.js
+Spring Boot | Servlets | JSP | REST APIs | Node.js | Struts
 
 ### Database
 MySQL | MongoDB | AWS RDS
 
 ### Tools
-Git | GitHub | Docker | AWS | Postman
+Git | GitHub | Docker | AWS | Postman | Tomcat 
 
 ---
 
@@ -44,15 +43,7 @@ MERN Stack
 Appointments, schedules, records.
 
 ---
-
-## 📈 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=vivek-info-tech&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-info-tech&layout=compact)
-
----
-
+ 
 ## 📫 Connect With Me
 
 LinkedIn: https://linkedin.com/in/vivek-info-tech  
